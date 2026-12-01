@@ -168,3 +168,32 @@ button.next{background:#f5d69a;color:#253044;border-color:#f5d69a}
  .controls{align-items:flex-end}.buttons button{padding:9px 12px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* === 2D storybook illustrations: visual layer upgrade === */
+.scene-opening,.pastoral,.valley,.goliath-scene,.david-arrives,.remembrance,.stream,.faceoff,.victory,.ending{
+  background-size:cover!important;
+  background-position:center center!important;
+  background-repeat:no-repeat!important;
+}
+.scene-opening{background-image:url("assets/daud-gembala.svg")!important}
+.pastoral{background-image:url("assets/daud-gembala.svg")!important}
+.valley{background-image:url("assets/pasukan-lembah.svg")!important}
+.goliath-scene{background-image:url("assets/goliat.svg")!important}
+.david-arrives{background-image:url("assets/daud-ke-saul.svg")!important}
+.remembrance{background-image:url("assets/daud-kenang-pertolongan.svg")!important}
+.stream{background-image:url("assets/sungai-batu.svg")!important}
+.faceoff{background-image:url("assets/daud-vs-goliat.svg")!important}
+.victory{background-image:url("assets/kemenangan.svg")!important}
+.ending{background-image:url("assets/penutup.svg")!important}
+.scene-opening>:not(.intro-copy),
+.pastoral>:not(.caption),
+.valley>:not(.caption),
+.goliath-scene>:not(.caption),
+.david-arrives>:not(.caption),
+.remembrance>:not(.caption),
+.stream>:not(.caption),
+.faceoff>:not(.caption),
+.victory>:not(.caption),
+.ending>:not(.ending-copy){display:none!important}
+.scene:after{background:linear-gradient(90deg,rgba(7,17,29,.20),transparent 72%),linear-gradient(0deg,rgba(7,15,26,.35),transparent 48%)}
+.scene-opening:after,.ending:after{background:linear-gradient(90deg,rgba(7,17,29,.46),transparent 80%),linear-gradient(0deg,rgba(7,15,26,.12),transparent 50%)}
